@@ -2,30 +2,30 @@ about:
   description: "A modular SQL linter and auto-formatter with support for multiple dialects and templated code."
   license: MIT
   homepage: https://www.sqlfluff.com
-  head: 2d87a5e
+  head: 5f9dbda
   archived: false
   latestVersion: "4.5.0"
   latestRelease: "4.5.0"
   latestPrerelease: "4.0.4a1"
-  collectedAt: 2026-12-01T18:24:12Z
+  collectedAt: 2026-12-02T23:18:59Z
 timeline:
   created: 2018-11-01
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-10-30
   lastRelease: 2026-10-30
   lastPrerelease: 2026-02-08
 popularity:
-  star: 10039
+  star: 10040
   watcher: 35
-  fork: 1366
+  fork: 1369
   release: 144
   contributor: 739
-  pullRequest: 5444
-  issue: 3901
+  pullRequest: 5457
+  issue: 3902
 language:
-  Python: 7143405
-  SQL: 1769271
-  Rust: 1165099
+  Python: 7157983
+  SQL: 1773744
+  Rust: 1189392
   TypeScript: 26311
   Vue: 21892
   JavaScript: 15516
@@ -33,87 +33,87 @@ language:
   Dockerfile: 2531
   Makefile: 1042
   Jinja: 117
-totalBytes: 10158748
+totalBytes: 10202092
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 241
-    openPR: 36
+    mergedPR: 242
+    openPR: 39
     closedIssue: 35
     openIssue: 12
-    commit: 232
+    commit: 238
   last60d:
-    since: 2026-10-02
-    release: 2
+    since: 2026-10-03
+    release: 1
     mergedPR: 418
-    openPR: 42
-    closedIssue: 84
-    openIssue: 19
-    commit: 433
+    openPR: 44
+    closedIssue: 83
+    openIssue: 20
+    commit: 439
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 2
-    mergedPR: 515
-    openPR: 43
-    closedIssue: 122
-    openIssue: 26
-    commit: 531
-  last180d:
-    since: 2026-06-04
-    release: 4
-    mergedPR: 814
-    openPR: 44
-    closedIssue: 214
-    openIssue: 28
-    commit: 817
-  last360d:
-    since: 2025-12-06
-    release: 15
-    mergedPR: 1145
-    openPR: 44
-    closedIssue: 396
-    openIssue: 41
-    commit: 1161
-  last720d:
-    since: 2024-12-11
-    release: 22
-    mergedPR: 1522
+    mergedPR: 519
     openPR: 45
+    closedIssue: 120
+    openIssue: 27
+    commit: 537
+  last180d:
+    since: 2026-06-05
+    release: 3
+    mergedPR: 819
+    openPR: 46
+    closedIssue: 215
+    openIssue: 28
+    commit: 823
+  last360d:
+    since: 2025-12-07
+    release: 15
+    mergedPR: 1151
+    openPR: 46
+    closedIssue: 397
+    openIssue: 41
+    commit: 1167
+  last720d:
+    since: 2024-12-12
+    release: 22
+    mergedPR: 1527
+    openPR: 47
     closedIssue: 767
     openIssue: 72
-    commit: 1535
+    commit: 1541
 total:
   release: 144
-  mergedPR: 4757
-  openPR: 45
-  closedIssue: 3657
-  openIssue: 244
-  commit: 7499
+  mergedPR: 4764
+  openPR: 47
+  closedIssue: 3659
+  openIssue: 243
+  commit: 7505
 ---
 path: /home/runner/.x-repo/github.com/sqlfluff/sqlfluff
-collectedAt: 2026-12-01T18:24:21Z
+collectedAt: 2026-12-02T23:19:10Z
 loc:
   Yaml:
-    code: 528803
-    comments: 15240
+    code: 529750
+    comments: 15305
     blanks: 4585
-    files: 2884
+    files: 2897
   Python:
-    code: 179975
-    comments: 14640
-    blanks: 21118
-    files: 499
+    code: 180384
+    comments: 14642
+    blanks: 21166
+    files: 500
   Sql:
-    code: 51294
-    comments: 4058
-    blanks: 11681
-    files: 3005
+    code: 51364
+    comments: 4074
+    blanks: 11738
+    files: 3018
   Rust:
-    code: 24497
-    comments: 1825
-    blanks: 2893
-    files: 102
+    code: 25118
+    comments: 1827
+    blanks: 2934
+    files: 103
   Toml:
     code: 649
     comments: 117
@@ -175,10 +175,10 @@ loc:
     blanks: 4
     files: 12
 total:
-  code: 788245
-  comments: 52371
-  blanks: 44292
-  files: 6618
+  code: 790292
+  comments: 52485
+  blanks: 44440
+  files: 6646
 ---
 date: "2026-11-30"
 repo:
