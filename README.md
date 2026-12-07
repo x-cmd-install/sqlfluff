@@ -14,14 +14,14 @@ x install sqlfluff
 
 ## Code insight
 
-Total: **797,374** lines of code across **6568** files in the top 5 languages.
+Total: **800,923** lines of code across **6586** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 530,751 | 15,337 | 4,586 | 2905 |
-| Python | 184,068 | 14,704 | 21,649 | 516 |
-| Sql | 51,467 | 4,089 | 11,777 | 3027 |
-| Rust | 26,847 | 1,863 | 3,054 | 110 |
+| Yaml | 532,671 | 15,383 | 4,602 | 2913 |
+| Python | 184,947 | 14,722 | 21,738 | 517 |
+| Sql | 51,677 | 4,094 | 11,830 | 3035 |
+| Rust | 27,385 | 1,901 | 3,092 | 111 |
 | Json | 2,545 | 0 | 0 | 10 |
 
 ## OpenSSF Scorecard
@@ -43,41 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.6.0` (2026-12-03)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 10,046 · **Forks**: 1,377 · **Open issues**: 3,903 · **Contributors**: 741
+- **Stars**: 10,045 · **Forks**: 1,378 · **Open issues**: 3,905 · **Contributors**: 745
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 4779 · **Open PRs**: 50 · **Closed issues**: 3661 · **Open issues**: 242 · **Commits**: 7521
+- **Releases**: 145 · **Merged PRs**: 4789 · **Open PRs**: 44 · **Closed issues**: 3664 · **Open issues**: 241 · **Commits**: 7531
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 211 | 44 | 27 | 10 | 203 |
-| last60d | 2026-10-07 | 2 | 412 | 47 | 82 | 19 | 435 |
-| 90d | 2026-09-07 | 3 | 528 | 47 | 118 | 26 | 538 |
-| last180d | 2026-06-09 | 4 | 825 | 49 | 215 | 28 | 824 |
-| 360d | 2025-12-11 | 16 | 1163 | 49 | 393 | 41 | 1182 |
-| last720d | 2024-12-16 | 23 | 1538 | 50 | 762 | 72 | 1555 |
-
-## Distribution status
-
-Reported by **32** distros on [repology.org](https://repology.org/project/sqlfluff). **2** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.3.0` | ⚠️ outdated |
-| Debian 14 | `4.3.0` | ⚠️ outdated |
-| Debian 13 | `3.3.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.3.5` | ⚠️ outdated |
-| Arch | `4.5.0` | ⚠️ outdated |
-| Homebrew | `4.6.0` | ✅ latest |
-| Nix unstable | `4.5.0` | ⚠️ outdated |
+| 30d | 2026-11-07 | 1 | 213 | 38 | 24 | 9 | 213 |
+| last60d | 2026-10-08 | 2 | 419 | 41 | 81 | 18 | 445 |
+| 90d | 2026-09-08 | 3 | 536 | 41 | 118 | 25 | 548 |
+| last180d | 2026-06-10 | 4 | 834 | 43 | 212 | 27 | 834 |
+| 360d | 2025-12-12 | 16 | 1173 | 43 | 394 | 40 | 1192 |
+| last720d | 2024-12-17 | 23 | 1547 | 44 | 763 | 71 | 1565 |
 
 ## Improve this data
 
@@ -88,4 +73,4 @@ Install metadata for sqlfluff lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:05:14Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:19:49Z._
