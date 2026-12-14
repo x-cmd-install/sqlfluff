@@ -14,14 +14,14 @@ x install sqlfluff
 
 ## Code insight
 
-Total: **809,828** lines of code across **6619** files in the top 5 languages.
+Total: **811,350** lines of code across **6623** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 534,504 | 15,478 | 3,926 | 2926 |
-| Python | 187,750 | 14,901 | 22,107 | 519 |
-| Sql | 51,941 | 4,111 | 11,941 | 3047 |
-| Rust | 31,391 | 1,968 | 3,364 | 117 |
+| Yaml | 535,779 | 15,501 | 3,939 | 2927 |
+| Python | 187,872 | 14,918 | 22,150 | 521 |
+| Sql | 52,081 | 4,129 | 11,971 | 3048 |
+| Rust | 31,376 | 1,974 | 3,364 | 117 |
 | Json | 2,546 | 0 | 0 | 10 |
 
 ## OpenSSF Scorecard
@@ -30,8 +30,8 @@ Overall score: **5.7 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.6.0` (2026-12-03)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 10,059 · **Forks**: 1,410 · **Open issues**: 3,910 · **Contributors**: 759
+- **Stars**: 10,061 · **Forks**: 1,413 · **Open issues**: 3,911 · **Contributors**: 763
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 4827 · **Open PRs**: 50 · **Closed issues**: 3676 · **Open issues**: 234 · **Commits**: 7569
+- **Releases**: 145 · **Merged PRs**: 4836 · **Open PRs**: 46 · **Closed issues**: 3677 · **Open issues**: 234 · **Commits**: 7578
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 197 | 41 | 19 | 7 | 169 |
-| last60d | 2026-10-14 | 2 | 427 | 48 | 73 | 16 | 431 |
-| 90d | 2026-09-14 | 3 | 558 | 48 | 121 | 22 | 565 |
-| last180d | 2026-06-16 | 4 | 855 | 49 | 210 | 24 | 851 |
-| 360d | 2025-12-18 | 16 | 1209 | 49 | 399 | 37 | 1223 |
-| last720d | 2024-12-23 | 23 | 1582 | 50 | 765 | 68 | 1598 |
+| 30d | 2026-11-14 | 1 | 198 | 38 | 19 | 7 | 178 |
+| last60d | 2026-10-15 | 2 | 426 | 44 | 74 | 16 | 440 |
+| 90d | 2026-09-15 | 3 | 566 | 45 | 121 | 22 | 574 |
+| last180d | 2026-06-17 | 4 | 862 | 46 | 210 | 24 | 860 |
+| 360d | 2025-12-19 | 16 | 1218 | 46 | 400 | 37 | 1232 |
+| last720d | 2024-12-24 | 23 | 1591 | 46 | 765 | 68 | 1607 |
 
 ## Distribution status
 
@@ -88,4 +88,4 @@ Install metadata for sqlfluff lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:18:32Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:07:38Z._
