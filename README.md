@@ -47,37 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,061 · **Forks**: 1,413 · **Open issues**: 3,911 · **Contributors**: 763
+- **Stars**: 10,063 · **Forks**: 1,418 · **Open issues**: 3,911 · **Contributors**: 763
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 4836 · **Open PRs**: 46 · **Closed issues**: 3677 · **Open issues**: 234 · **Commits**: 7578
+- **Releases**: 145 · **Merged PRs**: 4836 · **Open PRs**: 55 · **Closed issues**: 3677 · **Open issues**: 234 · **Commits**: 7578
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 198 | 38 | 19 | 7 | 178 |
-| last60d | 2026-10-15 | 2 | 426 | 44 | 74 | 16 | 440 |
-| 90d | 2026-09-15 | 3 | 566 | 45 | 121 | 22 | 574 |
-| last180d | 2026-06-17 | 4 | 862 | 46 | 210 | 24 | 860 |
-| 360d | 2025-12-19 | 16 | 1218 | 46 | 400 | 37 | 1232 |
-| last720d | 2024-12-24 | 23 | 1591 | 46 | 765 | 68 | 1607 |
-
-## Distribution status
-
-Reported by **31** distros on [repology.org](https://repology.org/project/sqlfluff). **4** are ✅ on the latest upstream release, **27** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.3.0` | ⚠️ outdated |
-| Debian 14 | `4.3.0` | ⚠️ outdated |
-| Debian 13 | `3.3.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.3.5` | ⚠️ outdated |
-| Arch | `4.6.0` | ✅ latest |
-| Homebrew | `4.6.0` | ✅ latest |
-| Nix unstable | `4.6.0` | ✅ latest |
+| 30d | 2026-11-15 | 1 | 179 | 46 | 19 | 7 | 178 |
+| last60d | 2026-10-16 | 2 | 424 | 53 | 73 | 16 | 440 |
+| 90d | 2026-09-16 | 3 | 565 | 54 | 119 | 22 | 574 |
+| last180d | 2026-06-18 | 4 | 857 | 55 | 208 | 24 | 860 |
+| 360d | 2025-12-20 | 16 | 1217 | 55 | 400 | 37 | 1232 |
+| last720d | 2024-12-25 | 23 | 1591 | 55 | 765 | 68 | 1607 |
 
 ## Improve this data
 
@@ -88,4 +73,4 @@ Install metadata for sqlfluff lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:07:38Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:42:06Z._
