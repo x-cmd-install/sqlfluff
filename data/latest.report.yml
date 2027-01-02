@@ -2,30 +2,30 @@ about:
   description: "A modular SQL linter and auto-formatter with support for multiple dialects and templated code."
   license: MIT
   homepage: https://www.sqlfluff.com
-  head: a3d24f1
+  head: 26293a4
   archived: false
   latestVersion: "4.6.1"
   latestRelease: "4.6.1"
   latestPrerelease: "4.0.4a1"
-  collectedAt: 2027-01-01T08:01:26Z
+  collectedAt: 2027-01-02T07:23:07Z
 timeline:
   created: 2018-11-01
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-17
   lastRelease: 2026-12-17
   lastPrerelease: 2026-02-08
 popularity:
-  star: 10088
+  star: 10089
   watcher: 35
-  fork: 1568
+  fork: 1582
   release: 146
-  contributor: 845
-  pullRequest: 5899
-  issue: 3950
+  contributor: 860
+  pullRequest: 5934
+  issue: 3954
 language:
-  Python: 8216495
-  SQL: 1921051
-  Rust: 1705191
+  Python: 8319296
+  SQL: 1934008
+  Rust: 1750584
   TypeScript: 57476
   Vue: 50465
   CSS: 18252
@@ -33,87 +33,87 @@ language:
   Dockerfile: 2531
   Makefile: 1042
   Jinja: 117
-totalBytes: 11988142
+totalBytes: 12149293
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
-    mergedPR: 316
+    mergedPR: 339
     openPR: 64
-    closedIssue: 35
-    openIssue: 13
-    commit: 341
+    closedIssue: 38
+    openIssue: 14
+    commit: 372
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
-    mergedPR: 578
+    mergedPR: 603
     openPR: 72
     closedIssue: 79
-    openIssue: 15
-    commit: 603
+    openIssue: 16
+    commit: 634
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 3
-    mergedPR: 755
+    mergedPR: 781
     openPR: 75
-    closedIssue: 129
-    openIssue: 21
-    commit: 794
+    closedIssue: 131
+    openIssue: 22
+    commit: 825
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 5
-    mergedPR: 1063
+    mergedPR: 1092
     openPR: 76
-    closedIssue: 224
-    openIssue: 28
-    commit: 1082
+    closedIssue: 221
+    openIssue: 29
+    commit: 1113
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 17
-    mergedPR: 1470
+    mergedPR: 1501
     openPR: 76
-    closedIssue: 429
-    openIssue: 41
-    commit: 1498
+    closedIssue: 431
+    openIssue: 42
+    commit: 1529
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 24
-    mergedPR: 1840
+    mergedPR: 1871
     openPR: 76
-    closedIssue: 788
-    openIssue: 68
-    commit: 1865
+    closedIssue: 791
+    openIssue: 69
+    commit: 1896
 total:
   release: 146
-  mergedPR: 5102
+  mergedPR: 5133
   openPR: 76
-  closedIssue: 3723
-  openIssue: 227
-  commit: 7849
+  closedIssue: 3728
+  openIssue: 226
+  commit: 7880
 ---
 path: /home/runner/.x-repo/github.com/sqlfluff/sqlfluff
-collectedAt: 2027-01-01T08:01:40Z
+collectedAt: 2027-01-02T07:23:20Z
 loc:
   Yaml:
-    code: 574492
-    comments: 16440
-    blanks: 4313
-    files: 3078
+    code: 577963
+    comments: 16495
+    blanks: 4363
+    files: 3087
   Python:
-    code: 204931
-    comments: 15714
-    blanks: 24215
-    files: 543
+    code: 207186
+    comments: 15828
+    blanks: 24548
+    files: 546
   Sql:
-    code: 55005
-    comments: 4305
-    blanks: 13060
-    files: 3209
+    code: 55224
+    comments: 4323
+    blanks: 13153
+    files: 3218
   Rust:
-    code: 37477
-    comments: 2099
-    blanks: 3758
-    files: 124
+    code: 38651
+    comments: 2107
+    blanks: 3848
+    files: 125
   Json:
     code: 2585
     comments: 0
@@ -125,9 +125,9 @@ loc:
     blanks: 93
     files: 21
   ForgeConfig:
-    code: 345
-    comments: 164
-    blanks: 109
+    code: 356
+    comments: 168
+    blanks: 114
     files: 4
   JavaScript:
     code: 265
@@ -166,8 +166,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 14517
-    blanks: 3339
+    comments: 14532
+    blanks: 3343
     files: 80
   Text:
     code: 0
@@ -175,10 +175,10 @@ loc:
     blanks: 4
     files: 12
 total:
-  code: 878030
-  comments: 56863
-  blanks: 49602
-  files: 7097
+  code: 885167
+  comments: 57141
+  blanks: 50187
+  files: 7119
 ---
 date: "2026-12-14"
 repo:
